@@ -1,4 +1,7 @@
-<h1 align="center">Hi 👋, I'm Tsaqif Hasbi Aghna Syarief</h1>
+<h1 align="center">
+  <img src="https://api.iconify.design/lucide/terminal.svg?color=%2358a6ff" width="28" height="28" align="absmiddle" />&nbsp;
+  Hi, I'm Tsaqif Hasbi Aghna Syarief
+</h1>
 <h3 align="center">Full-Stack Web Developer & AI/NLP Enthusiast</h3>
 
 <p align="center">
@@ -20,15 +23,16 @@
 
 ---
 
-### 👨‍💻 About Me
-- 🎓 **Education:** Final-year Informatics undergraduate at Universitas Jenderal Soedirman (GPA: 3.74/4.00).
-- 💼 **Experience:** Former Full-Stack Developer Intern at **PT Alfindo LF Makmur**, SEO Team Lead Intern at **PT SARI Teknologi**, and Laboratory Assistant for **Web Programming, OOP, and Data Structures**.
-- 🚀 **Currently Building:** **FotoKita** (a modern web photobooth with real-time computer vision) and finalizing my undergraduate thesis on **EV Public Opinion Marketing Intelligence** using IndoBERT & Social Network Analysis.
-- 🤝 **Open to:** Full-Stack Web Development internships, collaborative software projects, and AI/NLP engineering opportunities.
+### <img src="https://api.iconify.design/lucide/user.svg?color=%2358a6ff" width="20" height="20" align="absmiddle" />&nbsp; About Me
+
+- <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%2358a6ff" width="16" height="16" align="absmiddle" />&nbsp; **Education:** Final-year Informatics undergraduate at Universitas Jenderal Soedirman (GPA: 3.74/4.00).
+- <img src="https://api.iconify.design/lucide/briefcase.svg?color=%2358a6ff" width="16" height="16" align="absmiddle" />&nbsp; **Experience:** Former Full-Stack Developer Intern at **PT Alfindo LF Makmur**, SEO Team Lead Intern at **PT SARI Teknologi**, and Laboratory Assistant for **Web Programming, OOP, and Data Structures**.
+- <img src="https://api.iconify.design/lucide/rocket.svg?color=%2358a6ff" width="16" height="16" align="absmiddle" />&nbsp; **Currently Building:** **FotoKita** (a modern web photobooth with real-time computer vision) and finalizing my undergraduate thesis on **EV Public Opinion Marketing Intelligence** using IndoBERT & Social Network Analysis.
+- <img src="https://api.iconify.design/lucide/handshake.svg?color=%2358a6ff" width="16" height="16" align="absmiddle" />&nbsp; **Open to:** Full-Stack Web Development internships, collaborative software projects, and AI/NLP engineering opportunities.
 
 ---
 
-### 🛠️ Tech Stack
+### <img src="https://api.iconify.design/lucide/layers.svg?color=%2358a6ff" width="20" height="20" align="absmiddle" />&nbsp; Tech Stack
 
 **Languages**  
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
@@ -58,7 +62,7 @@
 
 ---
 
-### 🌟 Featured Projects
+### <img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%2358a6ff" width="20" height="20" align="absmiddle" />&nbsp; Featured Projects
 
 - **AI-Powered Marketing Intelligence System for EV Public Opinion (2026)**  
   End-to-end data pipeline collecting **385,000+ records** across 7 platforms, Dual-Model Fine-Tuned **IndoBERT** (>91% Accuracy & Macro-F1), **NetworkX** Social Network Analysis, and a 30-page interactive **Streamlit** executive dashboard.
@@ -69,9 +73,8 @@
 
 ---
 
-### 📊 GitHub Activity
+### <img src="https://api.iconify.design/lucide/activity.svg?color=%2358a6ff" width="20" height="20" align="absmiddle" />&nbsp; GitHub Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=TsaqifHasbi&theme=transparent&hide_border=true" alt="GitHub Streak" />
 </p>
-
