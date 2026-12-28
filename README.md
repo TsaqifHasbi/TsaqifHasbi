@@ -69,9 +69,9 @@
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TsaqifHasbi&show_icons=true&theme=transparent&hide_border=true" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TsaqifHasbi&layout=compact&theme=transparent&hide_border=true" height="150" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=TsaqifHasbi&theme=transparent&hide_border=true" alt="GitHub Streak" />
 </p>
+
